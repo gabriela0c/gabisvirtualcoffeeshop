@@ -51,7 +51,7 @@ def finish_sale(client_name, product_name):
         connection.commit()
 
         new_balance = balance - price
-        print(f"sale completed!")
+        print("sale completed!")
         print(f"new balance: $ {new_balance:.2f}")
 
     except Exception as e:
@@ -60,11 +60,3 @@ def finish_sale(client_name, product_name):
 
     connection.close()
 
-connection_test = sqlite3.connect('coffeeshop.db')
-connection_test.execute("INSERT OR IGNORE INTO Users (name, balance) VALUES ('Gabi', 50.00)")
-connection_test.commit()
-connection_test.close()
-
-finish_sale('Gabi', 'iced matcha latte')
-
-    

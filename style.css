@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffebcc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; 
+    font-family: 'Quicksand', sans-serif;
+    padding: 40px;
+}
+
+.showcase {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.image-menu {
+    max-width: 90vw; 
+    max-height: 85vh;
+    width: auto;
+    height: auto;
+    
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+.click-here {
+    background-color: #c99c93;
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 700;
+    padding: 15px 50px;
+    border-radius: 30px;
+    box-shadow: 0 5px 15px rgba(201, 156, 147, 0.4);
+    transition: all 0.3s ease;
+}
+
+.click-here:hover {
+    background-color: #b58376;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(201, 156, 147, 0.6);
+}
+.menu-wrapper {
+    position: relative; 
+    display: inline-flex;
+}
+
+.invisible {
+    position: absolute;
+    
+    top: 45%;
+    left: 15.5%;
+    width: 20%;
+    height: 4%;
+
+    background-color: rgba(255, 204, 201, 0.4); 
+    
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.invisible:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}

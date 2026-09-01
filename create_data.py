@@ -13,11 +13,11 @@ cursor.executescript("""
 -- Boissons
 INSERT INTO Products (name, price, image, category_id) VALUES ('iced vanilla latte', 15.00, 'vanilla.png', 1);
 INSERT INTO Products (name, price, image, category_id) VALUES ('iced matcha latte', 16.00, 'matcha.png', 1);
-INSERT INTO Products (name, price, image, category_id) VALUES ('iced lemonade', 10.00, 'lemonade.png', 1);
+INSERT INTO Products (name, price, image, category_id) VALUES ('iced strawberry latte', 10.00, 'strawberry.png', 1);
 
 -- Salé 
 INSERT INTO Products (name, price, image, category_id) VALUES ('croissant', 13.00, 'croissant.png', 2);
-INSERT INTO Products (name, price, image, category_id) VALUES ('galette', 14.00, 'galette.png', 2);
+INSERT INTO Products (name, price, image, category_id) VALUES ('croque monsieur', 14.00, 'croque.png', 2);
 INSERT INTO Products (name, price, image, category_id) VALUES ('quiche', 10.00, 'quiche.png', 2);
 
 -- Sucré
