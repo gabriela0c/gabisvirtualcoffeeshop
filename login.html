@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login - gabi's virtual coffee shop</title>
+    <link rel="stylesheet" href="login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="showcase">
+        <div class="login-wrapper">
+            
+            <img src="img/login.png" alt="login page" class="image-login">
+
+            <div class="login-box">
+                <h1>welcome!</h1>
+                <p>please, identify yourself.</p>
+
+                <form action="order.html" class="login-form">
+                    
+                    <div class="role-selection">
+                        <label class="check-label">
+                            <input type="radio" name="role" value="client" id="client-radio" checked onchange="toggleInputs()">
+                            client
+                        </label>
+                        <label class="check-label">
+                            <input type="radio" name="role" value="admin" id="admin-radio" onchange="toggleInputs()">
+                            admin
+                        </label>
+                    </div>
+
+                    <div class="input-group" id="client-fields">
+                        <label for="balance">initial balance ($)</label>
+                        <input type="number" id="balance" name="balance" placeholder="e.g. 50.00" step="0.01" min="0" required>
+                    </div>
+
+                    <div class="input-group hidden" id="admin-fields">
+                        <label for="password">admin password</label>
+                        <input type="password" id="password" name="password" placeholder="enter password">
+                    </div>
+
+                    <button type="submit" class="btn-enter">enter</button>
+                </form>
+            </div>
+            
+        </div>
+    </main>
+
+    <script>
+        function toggleInputs() {
+            const clientFields = document.getElementById('client-fields');
+            const adminFields = document.getElementById('admin-fields');
+            const balanceInput = document.getElementById('balance');
+            const passwordInput = document.getElementById('password');
+            
+            const isAdmin = document.getElementById('admin-radio').checked;
+
+            if (isAdmin) {
+                clientFields.classList.add('hidden');
+                adminFields.classList.remove('hidden');
+                
+                balanceInput.required = false;
+                passwordInput.required = true;
+            } else {
+                clientFields.classList.remove('hidden');
+                adminFields.classList.add('hidden');
+                
+                balanceInput.required = true;
+                passwordInput.required = false;
+            }
+        }
+    </script>
+
+</body>
+</html>

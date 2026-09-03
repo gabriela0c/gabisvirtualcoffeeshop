@@ -1,0 +1,13 @@
+body {
+    background-color: #ffebcc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; 
+    font-family: 'Quicksand', sans-serif;
+    padding: 40px;
+}
+
+.login {
+    background-color: #fdd5d3
+}
